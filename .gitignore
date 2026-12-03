@@ -52,3 +52,14 @@ scratch/
 # Agent local state (ledger, installed skills) - kept on disk, never committed
 .agent/
 .agents/
+
+# BEGIN:agents-kit-base
+# Managed by agents-kit (files sync) - do not edit inside the markers.
+# Agent local state (canon section 2: ledger + installed skills, never committed).
+.agent/
+.agents/
+# Agent harness session state (2026-10-04 lesson): not repository content.
+.zcode/
+# Disposable agent artifacts (2026-10-04 lesson).
+scratch/
+# END:agents-kit-base
