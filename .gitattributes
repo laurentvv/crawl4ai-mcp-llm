@@ -11,4 +11,21 @@
 # Windows launchers ship CRLF upstream; never translate them (2026-10-31 lesson).
 *.cmd -text
 *.bat -text
+# Binary assets inside installed skills: never line-convert them (2026-10-19
+# lesson; unslop webp references, 2026-11-24). These rules sit after the LF
+# rules on purpose: last matching rule wins, so binaries stay byte-stable
+# inside .agents/skills/ installs.
+*.jpg -text
+*.jpeg -text
+*.png -text
+*.gif -text
+*.webp -text
+*.mp4 -text
+*.mp3 -text
+*.wav -text
+*.m4a -text
+*.woff -text
+*.woff2 -text
+*.ttf -text
+*.otf -text
 # END:agents-kit-base
