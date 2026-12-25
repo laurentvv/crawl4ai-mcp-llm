@@ -5,6 +5,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-25
+
+### Changed
+- Upgraded all locked Python dependencies to their latest releases: crawl4ai 0.9.7, mcp 2.4.1, playwright 1.66.1, uvicorn 0.58.0, tokenizers 1.0.1 (major); dev group: ruff 0.17.8, mypy 2.5.0, pytest 9.2.0, pytest-cov 7.1.0. Verified locally (ruff, mypy strict, 158 tests, 92% coverage, `pip-audit` clean).
+
+### Documentation
+- Refreshed `README_PYPI.md` (PyPI long description) to match the current `README.md` tool descriptions.
+
 ## [0.3.0] - 2026-11-27
 
 ### Added
