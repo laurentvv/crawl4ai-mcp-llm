@@ -117,8 +117,8 @@ Once configured, you can use the crawler by asking your AI assistant to perform 
 | `crawl_page` | Fetch exactly one page and return its Markdown, without following links or writing any file (faster for "read this page" requests; renders an inline MCP App card) |
 | `close_session` | Close a browser session opened with `session_id` (idle sessions are also closed automatically after `CRAWL4AI_MCP_SESSION_TTL`) |
 | `open_crawl_explorer` | Open the interactive Crawl4AI Explorer (`aux_pane` side panel / `global` full-page view) to browse/search saved results, inspect individual crawled pages, launch crawls, and manage sessions |
-| `view_crawl_file` | Host-invoked Antigravity custom file viewer (`entrypoint: file`) for `.crawlmd` / `.crawl.md` exports |
-| `app_list_results` / `app_read_result` / `app_search_results` | Read-only app helpers (`visibility: ["app"]`) for paginated listings, full-text search, and on-demand full Markdown loading |
+| `view_crawl_file` | Host-invoked Antigravity custom file viewer (`entrypoint: file`) for `.crawlmd` / `.crawl.md` exports with per-page TOC, metadata, and one-click re-crawl |
+| `app_list_results` / `app_read_result` / `app_search_results` | Read-only app helpers (`visibility: ["app"]`) used by the MCP App UI for paginated listings, full-text search, and on-demand full Markdown loading |
 
 | Resource | Content |
 |----------|---------|
